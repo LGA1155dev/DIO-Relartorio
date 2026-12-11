@@ -93,7 +93,7 @@ Logo iria ficar tudo misturado, e como uma senha não pode ser misturada com out
 <p>Neste comando o "-h" representa a host no caso o seu alvo que tu quer atacar, o ip nem preciso explicar. <br> "-U" representa o usuario que você vai tentar entrar no caso nos escolhemos uma wordlist para testar varios nomes de usuarios e entrar em suas contas. <br> "-M" indica o Metodo usado  que em nosso caso é o metodo ftp que vamos tentar realizar o bruteforce. <br> "-t 6" indica o tempo que realizaremos o ataque ou seja 6 indica que queremos um teste de senhas mais rapidos, oque em alguns sistemas pode cair no rate limit</p>
 
 
-<h1 align="center">Conclusão e considerações finais: </h1>
+<h1 align="center">Conclusão e considerações finais 📋: </h1>
 
 <p>Após realizarmos o ataque de bruteforce, caso dê certo, o medusa irá indicar qual senha e usuario deu certo. Então iremos conseguir entrar com ele por meio do protocolo ftp, em nosso caso na maquina metasploitable2 o usuario admin se chama: msfadmin, e a senha: msfadmin.</br> Então iremos nos conectar por meio do ftp  a esse usuario admin utilizando o comando:<br><br>
 
