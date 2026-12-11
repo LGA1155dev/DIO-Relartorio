@@ -33,7 +33,7 @@ Por fim desta conexão com 3-way-handshake acontece um **"acknowledge"** por par
 <p>Agora que já conhecemos o nmap e sabemos o porque e pra que ele funciona vamos rodar alguns comandos basicos para fazer o reconhecimento do nosso alvo, porém pense que o nmap é uma maquina e injetar comandos é apenas girar uma manivela, caso não conheça e não entenda sobre o basico de programação ou redes, irá apenas estar aprendendo a girar uma manivela, e isso o claude faz muito melhor e mais eficiente do que qualquer um, por isso é importante ter uma base consolidada e lógica para quando for jogado a situações especificas conseguir fazer suas proprias ferramentas.</p> <br><br>
 
 
-<h1 align="center">Comandos basicos para reconhecimento que iremos usar:</h1>
+<h1 align="center">Comandos basicos para reconhecimento que iremos usar 👨🏽‍💻:</h1>
 
 <p>Primeiro, para saber quais portas estão abertas, os serviços e as versões que operam, utilizaremos o comando: <br><br>
 
