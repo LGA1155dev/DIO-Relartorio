@@ -1,7 +1,7 @@
 <div>
 
 <h1> DIO-Relartorio </h1>
-<hr>
+
 
 
 <h2> Para essa jornada que é até que rasuavelmente extensa precisamos pensar como um atacante, ele não sai atacando tudo oque vê pela frente porque apesar de fazer muito barulho, a chance de dar errado é grande. Entretanto nosso ataque deve se performar como um livro, tendo Introdução, Desenvolvimento e Conclusão. </h2>
