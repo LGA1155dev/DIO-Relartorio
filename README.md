@@ -1,11 +1,12 @@
 <div>
 
-<div align="center"> DIO-Relartorio </div>
+<h1> DIO-Relartorio </h1>
+<hr>
 
 
 <h2> Para essa jornada que é até que rasuavelmente extensa precisamos pensar como um atacante, ele não sai atacando tudo oque vê pela frente porque apesar de fazer muito barulho, a chance de dar errado é grande. Entretanto nosso ataque deve se performar como um livro, tendo Introdução, Desenvolvimento e Conclusão. </h2>
 
-<div align="center"> Início do Ataque ⚔️ </div>
+<h1> Início do Ataque ⚔️ </h1>
 
 <p>No começo do ataque começamos pela parte mais básica, indo atrás da identificação daquela maquina e coletando algumas informações. Basta verificar na propria vm com o comando **ip a** este é um comando voltado para OS's linux que retorna informações como o endereço ipv4 da maquina, endereço ipv6 da maquina e enderço MAC da placa de rede.</p>
 
